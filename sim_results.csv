@@ -1,0 +1,2 @@
+symbol,buy_date,buy_price,sell_date,sell_price,return_pct,max_drawdown_pct,triggered,rows
+H11,2026-01-07 00:00:00,8.1,2026-05-08 00:00:00,11.5,41.98,-48.75,none,27
